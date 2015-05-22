@@ -1,4 +1,4 @@
-Welcome to the Student-Attendance-Management-System wiki!
+
                                              一、学生考勤管理系统概要
 1.1项目名称
 学生考勤管理系统
